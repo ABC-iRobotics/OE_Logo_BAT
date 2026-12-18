@@ -10,3 +10,6 @@ The render_frames.py module can be used to make photo realistic renders and rend
 ## Images to YOLO format
 The images_to_yolo_format.py module can be used to convert rendered masks to YOLO format and create annotation files which contains bounding boxes.
 
+
+## Acknowledgement
+This software was developed within project no. 2019-1.3.1-KK-2019-00007 (Cyber-Medical Competence Centre, KIKOK), with the support provided from the National Research, Development and Innovation Fund of Hungary, financed under the 2019-1.3.1-KK funding scheme.
